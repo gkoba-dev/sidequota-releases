@@ -1,88 +1,91 @@
-# SideQuota: instalação
+# SideQuota: installation
 
-O SideQuota mostra, numa barrinha na borda da tela, quanto você já usou dos limites das suas assinaturas de IA no
-Windows: Codex, Claude Code e Antigravity. Você vê a porcentagem usada da janela de 5 horas e da semana, quando cada
-uma renova e, no Claude, os créditos extras, sem abrir nenhum site.
+SideQuota shows, in a slim bar on the edge of your screen, how much of your AI subscription limits you have used on
+Windows: Codex, Claude Code and Antigravity. You see the percentage used of the 5-hour and weekly windows, when each
+one resets and, for Claude, extra-usage credits, without opening any website.
 
-Você instala uma vez. Depois disso, o próprio aplicativo recebe as versões novas.
+You install it once. After that, the app receives new versions by itself.
 
-**[Baixar a versão mais recente](../../releases/latest)** (arquivo `SideQuota-Setup-<versão>.exe`)
+**[Download the latest version](../../releases/latest)** (file `SideQuota-Setup-<version>.exe`)
 
-Este repositório é privado: para baixar, aceite o convite que chegou no seu e-mail e entre no GitHub com a conta
-convidada.
+This repository is private: to download, accept the invitation sent to your email and sign in to GitHub with the
+invited account.
 
-## Antes de instalar
+The app's interface is in Brazilian Portuguese; this guide shows each label as it appears on screen, with a
+translation.
 
-- Windows 10 ou 11, 64 bits.
-- Pelo menos uma ferramenta instalada e com login na **sua** conta. O SideQuota não tem conta própria: ele lê o uso
-  pela sessão que essas ferramentas já têm.
-  - **Claude Code** (com assinatura do Claude; chave de API não tem esses limites): no PowerShell,
-    `irm https://claude.ai/install.ps1 | iex` e depois `claude auth login`.
-  - **Codex** (conta ChatGPT): o aplicativo do Codex, ou, com o Node.js instalado, `npm install -g @openai/codex` e
-    depois `codex login`.
-  - **Antigravity**: o CLI `agy` com login feito, e/ou o Antigravity IDE. O uso do IDE só atualiza com ele aberto.
-  - Se algum desses comandos mudar, siga a instrução de instalação oficial do provedor.
+## Before installing
 
-## Instalar
+- Windows 10 or 11, 64-bit.
+- At least one tool installed and signed in to **your** account. SideQuota has no account of its own: it reads usage
+  through the session those tools already have.
+  - **Claude Code** (with a Claude subscription; an API key does not have these limits): in PowerShell,
+    `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`.
+  - **Codex** (ChatGPT account): the Codex app, or, with Node.js installed, `npm install -g @openai/codex`, then
+    `codex login`.
+  - **Antigravity**: the `agy` CLI signed in, and/or the Antigravity IDE. IDE usage only updates while the IDE is open.
+  - If any of these commands change, follow the provider's official installation instructions.
 
-1. Em **Releases**, abra a versão mais recente e baixe `SideQuota-Setup-<versão>.exe`.
-2. Abra o arquivo. O instalador não tem assinatura digital, então o Windows pode mostrar
-   **"O Windows protegeu o computador"**. Clique em **Mais informações** e depois em **Executar assim mesmo**.
-   Se a TI da empresa bloquear o arquivo, avise quem te passou o link.
-3. O instalador roda sozinho, só para o seu usuário, sem pedir administrador, e abre o SideQuota ao terminar.
-4. Depois disso ele inicia junto com o Windows. Para abrir manualmente, procure **SideQuota** no menu Iniciar.
+## Install
 
-## Primeiro uso
+1. In **Releases**, open the latest version and download `SideQuota-Setup-<version>.exe`.
+2. Run the file. The installer is not digitally signed, so Windows may show
+   **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
+   If your company's IT blocks the file, tell whoever sent you the link.
+3. The installer runs by itself, for your user only, without administrator rights, and opens SideQuota when done.
+4. From then on it starts with Windows. To open it manually, search for **SideQuota** in the Start menu.
 
-1. Na primeira abertura, o painel mostra as ferramentas encontradas no seu computador. Marque as que quer
-   acompanhar e clique em **Concluir**. Se alguma estiver como **Não encontrado**, instale e faça login nela e
-   clique em **Verificar de novo**.
-2. Depois o SideQuota vira uma barrinha fina na **borda direita** do monitor onde está o mouse. A altura da tinta é o
-   uso da ferramenta principal. Passe o mouse sobre ela para abrir o painel; tire o mouse para fechar.
-3. O número grande é o limite mais usado da ferramenta principal. Clique numa linha do rodapé para trocar a
-   principal. Vermelho e amarelo indicam que um limite está perto do fim.
+## First use
 
-Para mudar as ferramentas depois: ícone do SideQuota na bandeja (perto do relógio) → **Configurar provedores…**
+1. On first launch, the panel lists the tools found on your computer. Tick the ones you want to follow and click
+   **Concluir** (Done). If one shows **Não encontrado** (Not found), install it, sign in, and click
+   **Verificar de novo** (Check again).
+2. SideQuota then becomes a slim bar on the **right edge** of the monitor your mouse is on. The fill level is the
+   main tool's usage. Hover over it to open the panel; move the mouse away to close it.
+3. The large number is the main tool's most-used limit. Click a line in the footer to make that tool the main one.
+   Red and amber mean a limit is close to running out.
 
-## Atualizações
+To change the tools later: SideQuota icon in the system tray (next to the clock) → **Configurar provedores…**
+(Configure providers).
 
-O aplicativo procura versões novas ao abrir e a cada 4 horas. Quando encontra uma, baixa em segundo plano e confere
-se o arquivo chegou íntegro. Depois aparece no painel o aviso **Versão <versão> pronta · Reiniciar**:
+## Updates
 
-- **Reiniciar** instala agora e reabre o SideQuota.
-- Se você ignorar o aviso, a versão nova é instalada quando você fechar o aplicativo.
+The app checks for new versions on launch and every 4 hours. When it finds one, it downloads it in the background
+and verifies that the file arrived intact. Then the panel shows **Versão <version> pronta · Reiniciar**
+(Version ready · Restart):
 
-No ícone da bandeja você vê a versão instalada e pode usar **Procurar atualizações** para procurar na hora. Suas
-escolhas (tema, ferramentas, principal) continuam depois da atualização.
+- **Reiniciar** (Restart) installs it now and reopens SideQuota.
+- If you ignore the notice, the new version is installed when you close the app.
 
-## Dados e privacidade
+The tray icon menu shows the installed version, and **Procurar atualizações** (Check for updates) checks right away.
+Your choices (theme, tools, main tool) are kept across updates.
 
-- O aplicativo roda no seu computador. Suas escolhas ficam em `%APPDATA%\sidequota`.
-- O SideQuota não tem servidor próprio e não envia nada para quem distribuiu o app. Para mostrar o uso, ele consulta
-  cada provedor com a sessão que você já tem: o Claude pela sessão do Claude Code, o Codex e o Antigravity pelos
-  próprios programas. Ele só lê o uso: não envia prompts, não cria pedidos aos modelos, não copia suas credenciais
-  e não muda nada na sua assinatura.
-- Fora isso, ele acessa a internet só para procurar atualizações neste repositório.
+## Data and privacy
 
-## Desinstalar
+- The app runs on your computer. Your choices are stored in `%APPDATA%\sidequota`.
+- SideQuota has no server of its own and sends nothing to whoever distributed the app. To show usage, it queries each
+  provider with the session you already have: Claude through the Claude Code session, Codex and Antigravity through
+  their own programs. It only reads usage: it sends no prompts, makes no model requests, does not copy your
+  credentials and changes nothing in your subscription.
+- Apart from that, it only goes online to check for updates in this repository.
 
-Abra **Configurações do Windows → Aplicativos → Aplicativos instalados → SideQuota → Desinstalar**. A inicialização
-com o Windows é removida junto. Suas escolhas em `%APPDATA%\sidequota` são mantidas; apague essa pasta se não for
-reinstalar.
+## Uninstall
 
-## Problemas comuns
+Open **Windows Settings → Apps → Installed apps → SideQuota → Uninstall**. The start-with-Windows entry is removed too.
+Your choices in `%APPDATA%\sidequota` are kept; delete that folder if you are not reinstalling.
 
-| Situação | O que fazer |
+## Common problems
+
+| Situation | What to do |
 | --- | --- |
-| "O Windows protegeu o computador" | **Mais informações → Executar assim mesmo** (instalador sem assinatura digital) |
-| Não acho o SideQuota na tela | Ele fica na borda direita do monitor onde está o mouse. Ou clique no ícone da bandeja → **Expandir / Recolher** |
-| Ferramenta "Não encontrado" | Instale e faça login nela, abra a bandeja → **Configurar provedores…** → **Verificar de novo** |
-| "Falha ao atualizar" ou "sem conexão" | Faça login de novo na própria ferramenta (`claude auth login`, `codex login`, `agy`) e clique em atualizar no painel |
-| Antigravity IDE "sem conexão" | O uso do IDE só é lido com o Antigravity IDE aberto |
-| "Não foi possível procurar atualizações" | Sem internet ou GitHub bloqueado pela rede da empresa; o aplicativo tenta de novo depois |
-| Outra coisa | Bandeja → **Copiar diagnóstico** e cole a mensagem para quem te passou o app (não inclui e-mails nem senhas) |
+| "Windows protected your PC" | **More info → Run anyway** (the installer is not digitally signed) |
+| I can't find SideQuota on screen | It sits on the right edge of the monitor your mouse is on. Or click the tray icon → **Expandir / Recolher** (Expand / Collapse) |
+| A tool shows "Não encontrado" (Not found) | Install it and sign in, then tray → **Configurar provedores…** → **Verificar de novo** (Check again) |
+| "Falha ao atualizar" (Update failed) or "sem conexão" (no connection) | Sign in again in the tool itself (`claude auth login`, `codex login`, `agy`) and click refresh in the panel |
+| Antigravity IDE shows "sem conexão" | IDE usage is only read while the Antigravity IDE is open |
+| "Não foi possível procurar atualizações" (Could not check for updates) | No internet, or GitHub is blocked on the company network; the app tries again later |
+| Anything else | Tray → **Copiar diagnóstico** (Copy diagnostics) and paste the text to whoever sent you the app (it contains no emails or passwords) |
 
 ---
 
-Este repositório guarda só os instaladores do SideQuota; o aplicativo instalado consulta as Releases daqui para se
-atualizar.
+This repository only holds SideQuota installers; the installed app checks the Releases here to update itself.
