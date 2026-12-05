@@ -8,9 +8,6 @@ You install it once. After that, the app receives new versions by itself.
 
 **[Download the latest version](../../releases/latest)** (file `SideQuota-Setup-<version>.exe`)
 
-This repository is private: to download, accept the invitation sent to your email and sign in to GitHub with the
-invited account.
-
 The app's interface is in Brazilian Portuguese; this guide shows each label as it appears on screen, with a
 translation.
 
